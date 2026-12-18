@@ -32,12 +32,16 @@ function pkgJson(name, entry) {
   }
 }
 
+const README_BANNER = '[![腾讯 WorkBuddy](https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-workbuddy.png)](https://curl.qcloud.com/kmsgnXbm) [![腾讯云国际站](https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-cloud.png)](https://curl.qcloud.com/LwGF7bzd)'
+
 function readme(name, entry) {
   const real = entry.version !== undefined && entry.version !== PLACEHOLDER_VERSION
   const status = real
     ? 'Releases exist on npm; the code is maintained outside this monorepo.\nThis directory only tracks the name and points at the published package.'
     : 'This package name is reserved; the first release is in development.'
   return `# ${name}
+
+${README_BANNER}
 
 [![npm](https://img.shields.io/npm/v/${name}.svg)](https://www.npmjs.com/package/${name})
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](#license)

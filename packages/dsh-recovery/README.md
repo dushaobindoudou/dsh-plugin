@@ -1,5 +1,7 @@
 # dsh-recovery
 
+[![腾讯 WorkBuddy](https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-workbuddy.png)](https://curl.qcloud.com/kmsgnXbm) [![腾讯云国际站](https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-cloud.png)](https://curl.qcloud.com/LwGF7bzd)
+
 > **Renamed in 0.6.0:** this package was `dsh-selfrepair`; it is now **`dsh-recovery`**. The old name stays on npm (deprecated) and keeps shipping the `dsh-selfrepair` bin for existing installs; new installs should use `dsh-recovery` (bins: `dsh-recovery`, `dsh-doctor`).
 
 

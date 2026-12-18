@@ -1,5 +1,7 @@
 # dsh-fashion
 
+[![腾讯 WorkBuddy](https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-workbuddy.png)](https://curl.qcloud.com/kmsgnXbm) [![腾讯云国际站](https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-cloud.png)](https://curl.qcloud.com/LwGF7bzd)
+
 [![npm](https://img.shields.io/npm/v/dsh-fashion.svg)](https://www.npmjs.com/package/dsh-fashion)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](#license)
 

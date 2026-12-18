@@ -1,5 +1,7 @@
 # dsh-plugin-forex
 
+[![腾讯 WorkBuddy](https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-workbuddy.png)](https://curl.qcloud.com/kmsgnXbm) [![腾讯云国际站](https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-cloud.png)](https://curl.qcloud.com/LwGF7bzd)
+
 [![npm](https://img.shields.io/npm/v/dsh-plugin-forex.svg)](https://www.npmjs.com/package/dsh-plugin-forex)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](#license)
 
